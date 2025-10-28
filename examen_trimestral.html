@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        header{
+            background: red;
+            grid-area: he;
+        }
+        #uno{
+            background: rebeccapurple;
+            grid-area:uno;
+        }
+        #dos{
+            background: green;
+            grid-area:dos;
+        }
+        #tres{
+            background: teal;
+            grid-area:tres;
+        }
+        aside{
+            background: orange;
+            width:100000px ;
+            height: 350px;
+            grid-area:cu;
+        }
+        body{
+            display: grid;
+            grid-template-rows: 150px 600px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-areas: 
+            "he he he he"
+            "uno dos dos tres"
+            "cu cu ci ci";
+        }
+        h1{
+             text-shadow: 1px 5px 3px;
+            animation-name: rene;
+             animation-duration: 5s;
+             animation-iteration-count: infinite;
+
+        }
+      
+        
+         @keyframes rene{
+         25%{
+            color: red;
+         }
+         75%{
+            color: yellow;
+         }
+         100%{
+            color: greenyellow;
+         }
+        
+
+        }
+    </style>
+</head>
+<body>
+     <h1> examen trimestral</h1>
+    <header>1</header>
+    <header></header>
+    <section id="uno">2</section>
+    <section id="dos">3</section>
+    <section id="tres">4</section>
+    <aside>5</aside>
+</body>
+</html>

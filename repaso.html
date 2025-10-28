@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        header{
+            background: red;
+            grid-area: he;
+        }
+        #uno{
+            background: rebeccapurple;
+            grid-area:uno;
+        }
+        #dos{
+            background: yellow;
+            grid-area:dos;
+        }
+        #tres{
+            background: green;
+            grid-area:tres;
+        }
+        aside{
+            background: teal;
+            grid-area:cu;
+        }
+        footer{
+            background: orange;
+            grid-area:ci;
+        }
+        body{
+            display: grid;
+            grid-template-rows: 200px 600px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-areas: 
+            "he he he he"
+            "uno dos dos tres"
+            "cu cu ci ci";
+        }
+    </style>
+</head>
+<body>
+    <header>1</header>
+    <section id="uno">2</section>
+    <section id="dos">3</section>
+    <section id="tres">4</section>
+    <aside>5</aside>
+    <footer>6</footer>
+    
+</body>
+</html>

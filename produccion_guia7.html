@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       nav{
+        background-color: aquamarine;
+        padding: 50px;
+        display: flex;
+   flex-direction:row;
+   justify-content: space-around;
+   flex-wrap: wrap;
+   background-image: url(morales.jfif);
+       }
+       a{
+        background-color: brown;
+        padding: 60px;
+        margin-left: 15px;
+       }
+     
+       
+       header{
+        background-color: aqua;
+       grid-area:uno;
+       background-image: url(adolf-hitler-1889-1945-german-politician-leader-nazi-440nw-4423909a.jpg);
+       }
+       
+       footer{
+        background-color: goldenrod;
+        grid-area:cua;
+        background-image: url(st\,small\,507x507-pad\,600x600\,f8f8f8.u1.jpg) ;
+
+        
+       }
+       #a{
+              order:3;
+       }
+       #a2{
+              order:1;
+       }
+       #a3{
+              order:2;
+              flex-grow: 2;
+       }
+       #u{
+              background:yellow;
+              grid-area:dos;
+              background-image: url(mono.avif);
+       }
+    #d{
+       background: green;
+       grid-area: tres;
+       background-image: url(sddefault.jpg);
+    }
+    body{
+       display:grid;
+       grid-template-rows: 250px 500px 100px;
+       grid-template-columns:50% 50%;
+       grid-template-areas: 
+       "uno uno"
+       " dos tres"
+       "cua cua";
+       gap:7px;
+    }
+    @media(max-width:900px){
+       #u{
+              background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxQiDuDl1EnRC8v8mfr-eu_Fv8t7JTI6m1tiTgVGhfQCUxpps6ijcXI9-BuMD-PxtTNVM&usqp=CAU");
+       }
+    }
+    @media(max-width:700px){
+ body{
+       display:grid;
+       grid-template-rows: 250px 400px 500px 100px;
+       grid-template-columns:100%;
+       grid-template-areas: 
+       "uno "
+       " dos"
+       "tres"
+       "cua ";
+       gap:7px;
+    }
+    }
+    </style>
+</head>
+<body>
+   
+   <header>
+<nav><a id="a" href="">ir a</a><a id="a2" href="">nosotros</a><a id="a3" href="">historia</a></nav>
+
+   </header> 
+<h1>ESA DOLIO </h1>
+    <section id="u">2</section>
+    <section id="d">3</section>
+   
+   <footer>7</footer>
+   <p>ella ya no me quiere</p>
+   <p>pienso q solo me usa</p>
+   <p>ella tiene otro y solo soy un reemplazo</p>
+</body>
+</html>

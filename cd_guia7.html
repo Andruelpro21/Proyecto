@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            background-color: blue;
+            padding: 50px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content:space-between;
+        }
+       #o{
+        order: 3;
+        }
+        #u{
+            order: 1;
+        }
+        #b{
+        order: 2;
+        flex-grow: 2;
+        }
+        header{
+            background-color: darkkhaki;
+        }
+        #c{
+            background-color: darksalmon;
+            grid-area: dos;
+        }
+        #d{
+            background-color: saddlebrown;
+            grid-area: tres;
+        }
+        body{
+            display: grid;
+            grid-template-rows: 100px 500px 100px;
+            grid-template-columns: 50% 50%;
+            grid-template-areas:
+            "uno uno"
+            "dos tres"
+            "cua cua";
+            gap: 10px;
+        }
+        e{
+            background-color: crimson;
+            grid-area: cuatro;
+        }
+        @media (max-width:900px){
+            #u{
+                background-color: deeppink;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+       <nav>
+     <a id="o" href ="">Historia</a>
+     <a id="u" href="" id="u">Actividades</a>
+     <a id="b" href="">Nosotros</a>
+    </nav>  
+    </header>
+   <section id="c"> 2</section>
+   <section id="d" >3</section>
+<footer id="e"></footer>
+</body>
+</html>     

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        header{
+            background-color: rgb(16, 103, 124);
+            font-size:30px;
+            padding:100px;
+        }
+        nav{
+            background-color: rgb(206, 110, 31);
+            padding:50px;
+            display: flex;
+       flex-direction: row;
+       justify-content: space-around;
+         }    
+         main{
+
+ }
+     #paginas{
+     order:3;
+     }
+     #imagenes{
+     order:1;
+     }
+     #apps{
+     order:2;
+     }
+     #h{
+        background:-webkit-radial-gradient(left,pink,white,blue);
+        padding: 50px;
+        font-size: 45px;
+        text-shadow: 4px 5px 6px pink ;
+        margin: 50px;
+        box-shadow: 10px 12px 10px black;
+        transition: all 13s ;
+        
+    
+     }
+     #h:hover{
+        color: red;
+         background: goldenrod;
+            transform: rotate(210deg);
+            transform: skew(20deg,50deg);
+     }
+     #tres1{
+        transition: all 5s;
+      
+     }
+     #tres1:hover{
+        background-color:aquamarine ;
+        box-shadow: 4px 5px 6px violet;
+          
+     }
+     #d{
+        float: right;
+     }
+     #d:hover{
+        transform:scale(2)
+     }
+     h4{
+        background: yellowgreen;
+        width: 100px;
+        height: 100px;
+        transition: all 5s;
+        animation-name: fernando;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+     }
+     @keyframes fernando{
+10%{
+    background-color: aqua;
+}
+20%{
+    background-color: red;
+}
+40%{
+    background-color: black;
+  /*  transform: scale(2);*/
+}
+60%{
+    background-color: aquamarine;
+}
+80%{
+    background-color: beige;
+}
+100%{
+    background-color: black;
+}
+
+     }
+
+     /*:hover{
+        background: teal;
+        transform: rotate(360deg);
+     }*/
+    </style>
+</head>
+<body>
+    <h3 id="h">Propiedades CSS3</h1>
+        <div>
+             <h1></h1>
+        <h1></h1>
+        <h1 id="d">1</h1>
+        <h1>2</h1>
+        <h1 id="tres1">3</h1>
+        </div>
+       
+   
+    <header>Clase Dirigida 7</header>
+    <nav>
+<a href="paginas">paginas</a>
+<a href="imagenes">imagenes</a>
+<a href="apps">apps</a>
+    </nav>
+    <main>
+        <h4>4</h4>
+</body>
+</html>

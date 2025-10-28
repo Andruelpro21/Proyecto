@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a{
+            background-color:aqua;
+            padding: 120px;
+        }
+        body{
+            background-color:brown ;
+            display: grid;
+            grid-template-rows:100px 500px 100px;
+            grid-template-columns: 50% 50%;
+            grid-template-areas:
+            "uno uno"
+            "dos tres"
+            "cua cua";
+            gap: 5px;
+        }
+        header{
+            background-color: antiquewhite;
+            grid-area: uno;
+            padding: 100px;
+            display: flex;
+            flex-direction:column ;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        #dos{
+            background-color: red;
+            grid-area:dos;
+        }
+        #tres{
+            background-color: blue;
+            grid-area: tres;
+        }
+        footer{
+            background-color: yellow;
+            grid-area: cua;
+        }
+@media(max-width:700px){
+    #dos{
+        background-color:yellowgreen;
+    }
+     body{
+            background-color:black ;
+            display: grid;
+            grid-template-rows:100px 500px 100px;
+            grid-template-columns: 50% 50%;
+            grid-template-areas:
+            "uno uno uno"
+            "uno tres cuatro"
+            "cua cua dos";
+            gap: 3px;
+        }
+
+
+}
+    </style>
+</head>
+<body>
+      <header>1</header>
+   <section id="dos">2</section>
+   <section id="tres">3</section>
+   <footer>4</footer>
+    
+</body>
+</html>

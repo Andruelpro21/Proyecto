@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Texto sobre imagen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+  <style>
+ 
+
+    #cj {
+        grid-area: uno;
+      width: 100%;
+      height: 500px; /* Ajusta la altura según necesites para simular el layout */
+      background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtbf9kSVcHpKZ0SLcDfgaa52SvcoK-vE8q5w&s');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 50px;
+    }
+
+    #letra {
+      font-family: 'Creepster', cursive;
+      font-size: 350px;
+      font-style: normal;
+      background: linear-gradient(to right, #02afff, #006bf7, #2f00ff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    #vargas {
+        grid-area: tres;
+      background-color: brown;
+      font-size: 30px;
+      color: black;
+      padding: 50px;
+      border-radius: 10px;
+      text-align: center;
+      width: 90%;
+      max-width: 900px;
+      margin-bottom: 50px;
+      display: grid;
+      grid-template-rows: auto auto;
+      row-gap: 20px;
+      justify-items: center;
+    }
+
+    #c {
+        grid-area: dos;
+      width: 90%;
+      max-width: 1100px;
+      margin-bottom: 50px;
+      display: flex;
+      justify-content: center;
+    }
+
+   
+
+    nav {
+        
+        grid-area: cuatro;
+      width: 100%;
+      height: 500px;
+      background-color: rgb(2, 19, 31);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+       body {
+      margin: 0;
+      background-color: #02afff;
+      background-size: cover;
+      background-attachment: fixed;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+display: grid;
+      grid-template-rows: 100px 30px 30px 50px;
+      grid-template-columns: 10%;
+      grid-template-areas: 
+      "uno"
+      "dos tres"
+      "cuatro";
+      gap: 20px;
+
+
+
+
+
+
+
+    }
+    
+  </style>
+</head>
+<body>
+  <section id="cj">
+    <h1 id="letra">DRAGON ICE!</h1>
+  </section>
+  <header id="vargas">
+    <h1 >introducción</h1>
+    <h2>Bienvenidos a nuestra presentación la cual trata sobre nuestro emprendimientos que son “HELADOS”. Queriendo lograr un producto dulce y que las personas degusten de un frio y delicioso postre.</h2>
+  </header>
+  <section id="c">
+    <img  src="https://images.aws.nestle.recipes/resized/204d4d0826008d3f1911e1e49249a8d0_copa_de_fresas_con_crema_1200_628.jpg" alt="" />
+  </section>
+  <nav>
+    XD
+  </nav>
+</body>
+</html>
+
